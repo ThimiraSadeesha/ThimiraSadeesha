@@ -1,52 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="2000" height="240" role="img" aria-label="GitOps pipeline: push, build, GHCR, review gate, k3s deploy" xmlns:c2pa="http://c2pa.org/manifest">
-  <defs>
-    <clipPath id="pr"><rect width="1000" height="120" rx="14"/></clipPath>
-  </defs>
-  <g clip-path="url(#pr)">
-    <rect width="1000" height="120" fill="#ffffff"/>
-    <text x="30" y="26" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10.5" fill="#8aa79a" letter-spacing="1.6">GITOPS DELIVERY PIPELINE</text>
-    <line x1="144" y1="58" x2="266" y2="58" stroke="#c8e0d4" stroke-width="1.6"/><line x1="334" y1="58" x2="466" y2="58" stroke="#c8e0d4" stroke-width="1.6"/><line x1="534" y1="58" x2="666" y2="58" stroke="#c8e0d4" stroke-width="1.6"/><line x1="734" y1="58" x2="856" y2="58" stroke="#c8e0d4" stroke-width="1.6"/>
-    <circle r="4.5" fill="#047857">
-      <animateMotion dur="6s" repeatCount="indefinite" path="M110,58 L890,58"/>
-      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;.05;.5;.92;1" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    
-  <g>
-    <rect x="76" y="39" width="68" height="38" rx="9" fill="#e8f5ee" stroke="#c8e0d4"/>
-    <rect x="76" y="39" width="68" height="38" rx="9" fill="none" stroke="#047857" stroke-width="1.6" opacity="0">
-      <animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;0.03;0.09;0.17;1" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="110" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#4a6b5c" text-anchor="middle">push</text>
-  </g>
-  <g>
-    <rect x="266" y="39" width="68" height="38" rx="9" fill="#e8f5ee" stroke="#c8e0d4"/>
-    <rect x="266" y="39" width="68" height="38" rx="9" fill="none" stroke="#047857" stroke-width="1.6" opacity="0">
-      <animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;0.22;0.28;0.36;1" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="300" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#4a6b5c" text-anchor="middle">build</text>
-  </g>
-  <g>
-    <rect x="466" y="39" width="68" height="38" rx="9" fill="#e8f5ee" stroke="#c8e0d4"/>
-    <rect x="466" y="39" width="68" height="38" rx="9" fill="none" stroke="#047857" stroke-width="1.6" opacity="0">
-      <animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;0.41;0.47;0.55;1" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="500" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#4a6b5c" text-anchor="middle">ghcr</text>
-  </g>
-  <g>
-    <rect x="666" y="39" width="68" height="38" rx="9" fill="#e8f5ee" stroke="#c8e0d4"/>
-    <rect x="666" y="39" width="68" height="38" rx="9" fill="none" stroke="#047857" stroke-width="1.6" opacity="0">
-      <animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;0.60;0.66;0.74;1" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="700" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#4a6b5c" text-anchor="middle">review</text>
-  </g>
-  <g>
-    <rect x="856" y="39" width="68" height="38" rx="9" fill="#e8f5ee" stroke="#c8e0d4"/>
-    <rect x="856" y="39" width="68" height="38" rx="9" fill="none" stroke="#047857" stroke-width="1.6" opacity="0">
-      <animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;0.79;0.85;0.93;1" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <text x="890" y="62" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#4a6b5c" text-anchor="middle">k3s</text>
-  </g>
-    <text x="970" y="104" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="9.5" fill="#8aa79a" text-anchor="end">prod gated behind required reviewers</text>
-    <rect x="0.5" y="0.5" width="999" height="119" rx="14" fill="none" stroke="#c8e0d4"/>
-  </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplY2U5ZTE0Yi01NDJkLTQ3MTctOTdjMi1kYjY1YTc0Y2RmMWEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGW2i4Ft61LJLE0fHq3rVn8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMmViZDU2Yy1kNDkwLTQ0NmYtYjMyMS04NTI3Mjc3NDE4NTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoAXthReG9EhYEOoQ9W6ibtAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgglFREWnksiXmEe/s160mV5dtu8U7QN031J5h5+WdP9vGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaO2fSLievhbVdggHb0ixHMEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDSfK3C2SMADfwhJDXESOpXpQHbW61lyZbH2RPD0kLajZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQ/pZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVjZTllMTRiLTU0MmQtNDcxNy05N2MyLWRiNjVhNzRjZGYxYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhmZDgwNzY4LWUxNzItNDRiYi1hNTU1LWMxNWM3MmVjODExNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCUVERaeSyJeYR7+zXrSZXl227xTtA3TfUnmHn5Z0/28aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyT+hTtBB+PjF0Qzy/cfn9NKqf/w3bs7M2AJ2jy+t2SyiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/F57/CaJmeHhdVl2meQqIyZCNOFfzfOhlqAJQwIPMHl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDbVOewDwxNjTIDfW7IfmgvEX3xzx8DwfZvXhpSv/WLXyU7VufiQfswGT50zHgjKq3MZ1UPeSq/PKLkD5zYr1JY=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 190" width="2000" height="380" role="img" aria-label="How I deliver: discover, analyze, design, build, deploy, support, then feedback starts the next round">
+<rect x=".5" y=".5" width="999" height="189" rx="14" fill="#ffffff" stroke="#c8e0d4"/>
+<text x="36" y="32" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#4a6b5c" letter-spacing="1.6">FROM PROBLEM TO PRODUCTION</text>
+<rect x="36" y="50" width="138" height="64" rx="10" fill="#e8f5ee" stroke="#c8e0d4"/>
+<rect x="36" y="50" width="138" height="64" rx="10" fill="none" stroke="#047857" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.001;0.080;0.160;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="105.0" y="78" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#1f3d30" text-anchor="middle">discover</text>
+<text x="105.0" y="99" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#4a6b5c" text-anchor="middle">sit with users</text>
+<path d="M174,82 H194" stroke="#047857" stroke-width="1.6"/>
+<rect x="194" y="50" width="138" height="64" rx="10" fill="#e8f5ee" stroke="#c8e0d4"/>
+<rect x="194" y="50" width="138" height="64" rx="10" fill="none" stroke="#047857" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.168;0.247;0.327;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="263.0" y="78" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#1f3d30" text-anchor="middle">analyze</text>
+<text x="263.0" y="99" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#4a6b5c" text-anchor="middle">map the process</text>
+<path d="M332,82 H352" stroke="#047857" stroke-width="1.6"/>
+<rect x="352" y="50" width="138" height="64" rx="10" fill="#e8f5ee" stroke="#c8e0d4"/>
+<rect x="352" y="50" width="138" height="64" rx="10" fill="none" stroke="#047857" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.334;0.413;0.493;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="421.0" y="78" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#1f3d30" text-anchor="middle">design</text>
+<text x="421.0" y="99" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#4a6b5c" text-anchor="middle">scope a solution</text>
+<path d="M490,82 H510" stroke="#047857" stroke-width="1.6"/>
+<rect x="510" y="50" width="138" height="64" rx="10" fill="#e8f5ee" stroke="#c8e0d4"/>
+<rect x="510" y="50" width="138" height="64" rx="10" fill="none" stroke="#047857" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.501;0.580;0.660;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="579.0" y="78" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#1f3d30" text-anchor="middle">build</text>
+<text x="579.0" y="99" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#4a6b5c" text-anchor="middle">ship small</text>
+<path d="M648,82 H668" stroke="#047857" stroke-width="1.6"/>
+<rect x="668" y="50" width="138" height="64" rx="10" fill="#e8f5ee" stroke="#c8e0d4"/>
+<rect x="668" y="50" width="138" height="64" rx="10" fill="none" stroke="#047857" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.668;0.747;0.827;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="737.0" y="78" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#1f3d30" text-anchor="middle">deploy</text>
+<text x="737.0" y="99" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#4a6b5c" text-anchor="middle">release safely</text>
+<path d="M806,82 H826" stroke="#047857" stroke-width="1.6"/>
+<rect x="826" y="50" width="138" height="64" rx="10" fill="#e8f5ee" stroke="#c8e0d4"/>
+<rect x="826" y="50" width="138" height="64" rx="10" fill="none" stroke="#047857" stroke-width="2" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.834;0.913;0.993;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="895.0" y="78" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#1f3d30" text-anchor="middle">support</text>
+<text x="895.0" y="99" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#4a6b5c" text-anchor="middle">train and improve</text>
+<path d="M895.0,116 V144 Q895.0,156 883.0,156 H117.0 Q105.0,156 105.0,144 V122" fill="none" stroke="#047857" stroke-width="1.6" stroke-dasharray="5 5"/>
+<path d="M100.0,126 L105.0,118 L110.0,126" fill="none" stroke="#047857" stroke-width="1.8"/>
+<rect x="375" y="144" width="250" height="24" fill="#ffffff"/>
+<text x="500" y="160" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#4a6b5c" text-anchor="middle">feedback starts the next round</text></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" width="960" height="280" role="img" aria-label="Zent: Watch Linux servers and manage their Docker containers over SSH">
+<rect x=".5" y=".5" width="479" height="139" rx="12" fill="#07120d" stroke="#1d3b2c"/>
+<rect x="24" y="24" width="4" height="20" rx="2" fill="#6ee7b7"/>
+<text x="38" y="41" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#6ee7b7">Zent</text>
+<text x="24" y="70" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#d7ebe0">Watch Linux servers and manage their</text>
+<text x="24" y="91" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#d7ebe0">Docker containers over SSH</text>
+<text x="24" y="120" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#89a89a">FastAPI · Next.js · Docker</text>
+</svg>

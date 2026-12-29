@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" width="960" height="280" role="img" aria-label="CloudSim: Local AWS-style cloud training simulator with IAM, VPC networking and guided labs">
+<rect x=".5" y=".5" width="479" height="139" rx="12" fill="#ffffff" stroke="#c8e0d4"/>
+<rect x="24" y="24" width="4" height="20" rx="2" fill="#047857"/>
+<text x="38" y="41" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#047857">CloudSim</text>
+<text x="24" y="70" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#1f3d30">Local AWS-style cloud training simulator</text>
+<text x="24" y="91" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#1f3d30">with IAM, VPC networking and guided labs</text>
+<text x="24" y="120" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#4a6b5c">Go · Rust · Next.js</text>
+</svg>

@@ -20,7 +20,7 @@ At **Maxim Impressions** I work across the whole problem: understanding what the
 
 The biggest lesson so far: the hard part is rarely the code. It is understanding what people really need.
 
-Off the clock I build things to understand them. **CloudSim** is an AWS-style cloud platform I wrote from scratch across ~60,000 lines of Go, Rust and TypeScript, because the fastest way to learn how IAM, VPC routing and auto-scaling actually work is to implement them. It runs on a **k3s cluster I operate myself**, deployed through the pipeline below.
+Off the clock I build things to understand them. **CloudSim** is an AWS-style cloud platform I wrote from scratch across ~60,000 lines of Go, Rust and TypeScript, because the fastest way to learn how IAM, VPC routing and auto-scaling actually work is to implement them. It runs on a **k3s cluster I operate myself**, deployed through a GitOps pipeline.
 
 <br>
 
@@ -40,7 +40,7 @@ Off the clock I build things to understand them. **CloudSim** is an AWS-style cl
 
 | Component | What's deployed | Measured |
 |:--|:--|:--|
-| **Backend architecture** | Go (Gin/GORM) · NestJS · .NET · gRPC · REST · SOAP | 5+ client systems integrated, 60% less integration time |
+| **Backend architecture** | Go (Gin/GORM) · NestJS · .NET · Spring Boot · gRPC · REST · SOAP | 5+ client systems integrated, 60% less integration time |
 | **Data layer** | MySQL/MariaDB · PostgreSQL · MongoDB · Redis | 50,000+ daily transactions @ 99.9% uptime |
 | **Performance** | Query tuning · stored procedures · indexing · caching | 6s → 2s on BI report retrieval |
 | **Real-time & IoT** | RabbitMQ · MQTT · WebSocket · RFID (Chainway, Zebra) | 75% lower latency, 200+ devices, 95% tracking accuracy |
@@ -49,15 +49,24 @@ Off the clock I build things to understand them. **CloudSim** is an AWS-style cl
 
 <br>
 
-## `~` delivery pipeline
+## `~` how I deliver
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <img src="assets/pipeline-light.svg" width="100%" alt="GitOps pipeline: push, build, GHCR, review gate, k3s deploy">
+  <img src="assets/pipeline-light.svg" width="100%" alt="How I deliver: discover, analyze, design, build, deploy, support, then feedback starts the next round">
 </picture>
 
+| Step | What I do |
+|:--|:--|
+| **Discover** | Sit with the factory, planning, finance or customer team that has the problem |
+| **Analyze** | Map how the work runs today and find where time or data gets lost |
+| **Design** | Agree the requirements and scope the smallest solution that fixes it |
+| **Build** | Ship small, working pieces and review them with the people who will use them |
+| **Deploy** | Release with Docker and CI/CD pipelines, and check it works in production |
+| **Support** | Train users, fix production issues and feed what I learn into the next round |
+
 <details>
-<summary><b>How my cluster actually works</b></summary>
+<summary><b>How I deploy on my own cluster</b></summary>
 <br>
 
 Everything in [`k8s-config`](https://github.com/ThimiraSadeesha/k8s-config) is the source of truth for what runs in `dev` and `prod`. Push to a branch, GitHub Actions builds the image to GHCR → CI writes the new tag into the matching Kustomize overlay → the overlay is applied. Production waits behind a required reviewer.
@@ -75,20 +84,16 @@ Everything in [`k8s-config`](https://github.com/ThimiraSadeesha/k8s-config) is t
 ## `~` featured builds
 
 <p align="center">
-  <a href="https://github.com/ThimiraSadeesha/aws-simulation">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThimiraSadeesha&repo=aws-simulation&theme=dark&hide_border=true&bg_color=07120d&title_color=10b981&icon_color=6ee7b7" alt="CloudSim">
-  </a>
-  <a href="https://github.com/ThimiraSadeesha/k8s-config">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThimiraSadeesha&repo=k8s-config&theme=dark&hide_border=true&bg_color=07120d&title_color=10b981&icon_color=6ee7b7" alt="k8s-config">
-  </a>
+  <a href="https://github.com/ThimiraSadeesha/aws-simulation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cloudsim-dark.svg"><img width="49%" src="assets/card-cloudsim-light.svg" alt="CloudSim: Local AWS-style cloud training simulator with IAM, VPC networking and guided labs"></picture></a>
+  <a href="https://pocket.auren.rest/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pocket-dark.svg"><img width="49%" src="assets/card-pocket-light.svg" alt="Pocket: Free monthly budget planner that shows what you really saved"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ThimiraSadeesha/repliq-db-cli">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThimiraSadeesha&repo=repliq-db-cli&theme=dark&hide_border=true&bg_color=07120d&title_color=10b981&icon_color=6ee7b7" alt="Repliq DB">
-  </a>
-  <a href="https://github.com/ThimiraSadeesha/zent-app">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ThimiraSadeesha&repo=zent-app&theme=dark&hide_border=true&bg_color=07120d&title_color=10b981&icon_color=6ee7b7" alt="Zent">
-  </a>
+  <a href="https://github.com/ThimiraSadeesha/repliq-db-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-repliq-db-dark.svg"><img width="49%" src="assets/card-repliq-db-light.svg" alt="Repliq DB: CLI that backs up and copies whole MySQL databases, on npm and Homebrew"></picture></a>
+  <a href="https://github.com/ThimiraSadeesha/zent-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-zent-dark.svg"><img width="49%" src="assets/card-zent-light.svg" alt="Zent: Watch Linux servers and manage their Docker containers over SSH"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ThimiraSadeesha/k8s-config"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-k8s-config-dark.svg"><img width="49%" src="assets/card-k8s-config-light.svg" alt="K3s cluster: Source of truth for the Kubernetes cluster I run myself"></picture></a>
+  <a href="https://github.com/ThimiraSadeesha/lumilogger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lumilogger-dark.svg"><img width="49%" src="assets/card-lumilogger-light.svg" alt="Lumi Logger: Small TypeScript logging library for Node.js, published on npm"></picture></a>
 </p>
 
 **CloudSim**: an AWS-style cloud simulation and training platform. Go backend with a full IAM policy engine (explicit Deny > Allow > implicit deny), a Rust `tokio`/`axum` simulation engine running lifecycle state machines, an event bus and network/load-balancer/auto-scaling simulation, a Next.js console and an AWS-CLI-style Go CLI. Simulates EC2, VPC, IAM/STS, S3, ELB, Auto Scaling, CloudWatch, SQS, SNS and DynamoDB, with guided labs validated against live simulator state. Covered by Go race tests, Rust criterion benchmarks, Vitest, Playwright e2e and a full-stack system test for restart and engine-failure recovery.
@@ -102,7 +107,6 @@ Everything in [`k8s-config`](https://github.com/ThimiraSadeesha/k8s-config) is t
 | Repo | What it is |
 |:--|:--|
 | [`n8n-automations`](https://github.com/ThimiraSadeesha/n8n-automations) | AI recruitment workflow: LLM screening, calendar scheduling, Airtable logging |
-| [`lumilogger`](https://github.com/ThimiraSadeesha/lumilogger) | Lumi Logger, TypeScript logging library, published on npm |
 | [`nodejs-k8s`](https://github.com/ThimiraSadeesha/nodejs-k8s) | Node.js deployment and orchestration on Kubernetes |
 | [`postgres-replication-docker`](https://github.com/ThimiraSadeesha/postgres-replication-docker) | PostgreSQL primary/replica replication with Docker |
 | [`my-portfolio`](https://github.com/ThimiraSadeesha/my-portfolio) | sadeesha.me |
@@ -151,12 +155,7 @@ Both **Repliq DB** and **Lumi Logger** are published on npm.
 
 <br>
 
-## `~` metrics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ThimiraSadeesha&show_icons=true&hide_border=true&theme=dark&bg_color=07120d&title_color=10b981&icon_color=6ee7b7" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThimiraSadeesha&layout=compact&hide_border=true&langs_count=8&theme=dark&bg_color=07120d&title_color=10b981" alt="Top languages">
-</p>
+## `~` credentials
 
 <p align="center">
   <img src="https://img.shields.io/badge/Certifications-Go%20·%20Docker%20·%20Neo4j%20·%20Postman-10b981?style=flat-square" alt="Certifications">
