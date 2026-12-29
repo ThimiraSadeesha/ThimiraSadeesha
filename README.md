@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Thimira Sadeesha, Full Stack, Backend and Cloud Engineer">
+  <img src="assets/banner-light.svg" width="100%" alt="Thimira Sadeesha, Forward Deployed Software Engineer">
 </picture>
 
 <p align="center">
@@ -14,13 +14,25 @@
 
 ## `~` whoami
 
-Software engineer, three years in, working where the backend meets the infrastructure under it.
+**Forward Deployed Software Engineer. I turn factory and customer problems into production software.**
 
-At **Maxim Impressions** I build enterprise platforms that run daily operations for real clients: REST and gRPC APIs, Go microservices for the latency-sensitive paths, event-driven pipelines on RabbitMQ and MQTT, and the databases holding it all up. I joined as an intern and was promoted inside the first year.
+At **Maxim Impressions** I work across the whole problem: understanding what the factory floor, planning or finance team needs, designing the solution, building it, deploying it and training the people who use it. I joined as an intern in 2023, became an Associate Software Engineer in 2024 and moved into this role in January 2027.
 
-The work I like best is the unglamorous kind: finding out *why* a production system is slow, then fixing it properly rather than caching over it.
+The biggest lesson so far: the hard part is rarely the code. It is understanding what people really need.
 
 Off the clock I build things to understand them. **CloudSim** is an AWS-style cloud platform I wrote from scratch across ~60,000 lines of Go, Rust and TypeScript, because the fastest way to learn how IAM, VPC routing and auto-scaling actually work is to implement them. It runs on a **k3s cluster I operate myself**, deployed through the pipeline below.
+
+<br>
+
+## `~` problems solved
+
+| Who had the problem | What I built | Built with |
+|:--|:--|:--|
+| **Factory floor** | Manufacturing execution system: live machine, operator and work order tracking with TV dashboards | Go · WebSocket · gRPC · MariaDB |
+| **Planning, sales & finance** | ERP: sales orders, work orders, production planning, packing lists and invoicing | NestJS · Angular · MariaDB · Redis |
+| **Customers & suppliers** | An SAP supplier portal's SOAP services turned into clean JSON APIs | Go · SOAP · REST |
+| **Order entry** | Customer purchase orders processed into the ERP automatically | n8n |
+| **Artwork & labels** | Label platform with a design, proof and release workflow, plus secure access to NAS storage | .NET · PostgreSQL · Next.js · SMB 3 |
 
 <br>
 
@@ -28,8 +40,8 @@ Off the clock I build things to understand them. **CloudSim** is an AWS-style cl
 
 | Component | What's deployed | Measured |
 |:--|:--|:--|
-| **Backend architecture** | Go (Gin/GORM) microservices · NestJS · gRPC · REST | 5+ client systems integrated, 60% less integration time |
-| **Data layer** | MySQL · MongoDB · PostgreSQL · Redis | 50,000+ daily transactions @ 99.9% uptime |
+| **Backend architecture** | Go (Gin/GORM) · NestJS · .NET · gRPC · REST · SOAP | 5+ client systems integrated, 60% less integration time |
+| **Data layer** | MySQL/MariaDB · PostgreSQL · MongoDB · Redis | 50,000+ daily transactions @ 99.9% uptime |
 | **Performance** | Query tuning · stored procedures · indexing · caching | 6s → 2s on BI report retrieval |
 | **Real-time & IoT** | RabbitMQ · MQTT · WebSocket · RFID (Chainway, Zebra) | 75% lower latency, 200+ devices, 95% tracking accuracy |
 | **Cloud & infra** | Kubernetes (k3s) · Docker · Nginx · Linux · AWS | self-managed cluster, GitOps delivery |
@@ -81,17 +93,19 @@ Everything in [`k8s-config`](https://github.com/ThimiraSadeesha/k8s-config) is t
 
 **CloudSim**: an AWS-style cloud simulation and training platform. Go backend with a full IAM policy engine (explicit Deny > Allow > implicit deny), a Rust `tokio`/`axum` simulation engine running lifecycle state machines, an event bus and network/load-balancer/auto-scaling simulation, a Next.js console and an AWS-CLI-style Go CLI. Simulates EC2, VPC, IAM/STS, S3, ELB, Auto Scaling, CloudWatch, SQS, SNS and DynamoDB, with guided labs validated against live simulator state. Covered by Go race tests, Rust criterion benchmarks, Vitest, Playwright e2e and a full-stack system test for restart and engine-failure recovery.
 
+**[Pocket](https://pocket.auren.rest/)**: a free monthly budget planner, live now. It works out what you really saved, splits spending into needs and wants, spreads big bills over the months before they are due, and imports your Excel budget. Built with Next.js, Supabase and MariaDB.
+
 <details>
 <summary><b>More from the workshop</b></summary>
 <br>
 
 | Repo | What it is |
 |:--|:--|
-| [`n8n-ai-recruitment-pipeline`](https://github.com/ThimiraSadeesha/n8n-ai-recruitment-pipeline) | AI recruitment workflow: LLM screening, calendar scheduling, Airtable logging |
+| [`n8n-automations`](https://github.com/ThimiraSadeesha/n8n-automations) | AI recruitment workflow: LLM screening, calendar scheduling, Airtable logging |
 | [`lumilogger`](https://github.com/ThimiraSadeesha/lumilogger) | Lumi Logger, TypeScript logging library, published on npm |
 | [`nodejs-k8s`](https://github.com/ThimiraSadeesha/nodejs-k8s) | Node.js deployment and orchestration on Kubernetes |
 | [`postgres-replication-docker`](https://github.com/ThimiraSadeesha/postgres-replication-docker) | PostgreSQL primary/replica replication with Docker |
-| [`MyPortfolio`](https://github.com/ThimiraSadeesha/MyPortfolio) | sadeesha.me |
+| [`my-portfolio`](https://github.com/ThimiraSadeesha/my-portfolio) | sadeesha.me |
 
 Both **Repliq DB** and **Lumi Logger** are published on npm.
 
@@ -108,7 +122,7 @@ Both **Repliq DB** and **Lumi Logger** are published on npm.
 </tr>
 <tr>
   <td align="right"><b>Backend</b></td>
-  <td><img src="https://skillicons.dev/icons?i=nestjs,nodejs,spring,fastapi,flask,graphql&perline=11" height="38" alt="NestJS, Node.js, Spring Boot, FastAPI, Flask, GraphQL"></td>
+  <td><img src="https://skillicons.dev/icons?i=nestjs,nodejs,dotnet,spring,fastapi,flask,graphql&perline=11" height="38" alt="NestJS, Node.js, .NET, Spring Boot, FastAPI, Flask, GraphQL"></td>
 </tr>
 <tr>
   <td align="right"><b>Frontend &amp; mobile</b></td>
@@ -125,7 +139,7 @@ Both **Repliq DB** and **Lumi Logger** are published on npm.
 </table>
 
 <p align="center">
-  <sub>Also: gRPC · MQTT · Kustomize · k3s · GHCR · VictoriaMetrics · Frappe ERP · n8n · RFID (Chainway &amp; Zebra SDKs) · Postman · Jira</sub>
+  <sub>Also: ERP · MES · SAP/SOAP integration · gRPC · MQTT · Kustomize · k3s · GHCR · VictoriaMetrics · Frappe/ERPNext · n8n · RFID (Chainway &amp; Zebra SDKs) · Postman · Jira</sub>
 </p>
 
 <br>
@@ -155,10 +169,10 @@ Both **Repliq DB** and **Lumi Logger** are published on npm.
 ## `~` currently
 
 ```
+▸ building manufacturing, label and integration platforms at Maxim Impressions
 ▸ going deeper on Go, distributed systems and cloud-native architecture
 ▸ extending CloudSim: Lambda, RDS and CloudFormation are still 501 Not Implemented
 ▸ working toward AWS Certified Cloud Practitioner
-▸ open to full stack, backend and cloud engineering roles
 ```
 
 <br>
